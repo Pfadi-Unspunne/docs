@@ -2,10 +2,10 @@
 The tech stack defines the technologies used in the Pfadi Unspunne projects. 
 
 ## Backend
-- NestJS -> NodeJs framework for API development
-- Pirsma -> ORM for database management
-- Mariadb -> Relational database management system
-- Nodemailer -> NodeJs module for sending emails
+- NestJS -> Node.js framework for API development
+- Prisma -> ORM for database management
+- MariaDB -> Relational database management system
+- Nodemailer -> Node.js module for sending emails
 
 ## Frontend
 - Astro -> Framework for building static web applications
