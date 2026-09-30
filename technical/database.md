@@ -1,9 +1,10 @@
 # Database
+## Conseptual Model
 ``` mermaid
 erDiagram
-   Parent ||--o{ Participant : is-parent-of
+   Parent }o--o{ Participant : is-parent-of
     Participant ||--o{ Level : belongs-to
-    Leader ||--o{ Activity : creates
+    Leader }o--|| Activity : creates
     Leader ||--o{ Level : belongs-to
     Activity ||--o{ Level : targets
 
@@ -59,3 +60,6 @@ erDiagram
         string name
     }
 ```
+
+## Logical Model
+![Logical Model](./logical_model.png)
