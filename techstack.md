@@ -9,7 +9,7 @@ The tech stack defines the technologies used in the Pfadi Unspunne projects.
 
 ## Frontend
 - Astro -> Framework for building static web applications
-- React -> JavaScript library for highly dynamic user interfaces 
+- VUE -> JavaScript framework for highly dynamic user interfaces 
 
 ## Deployment
 - Docker -> Containerization platform for deploying applications
