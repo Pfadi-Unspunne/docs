@@ -22,6 +22,11 @@ docs: update README with new instructions
 chore: update dependencies to latest versions
 ```
 
+## Branches
+
+Pull requests into `main` may only come from `develop`. In the
+registration-system-api this is enforced by a GitHub Action.
+
 ## Code Conventions
 
 When writing code, it is important to follow the code conventions for that specific language. This includes naming conventions, formatting, and other best practices. Generally, you can follow the conventions usually known in the community for that specific language. When developing in TypeScript, you should follow the [TypeScript Style Guide](ts_style_guide.md) and Coding Conventions. 
