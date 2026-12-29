@@ -24,8 +24,19 @@ chore: update dependencies to latest versions
 
 ## Branches
 
-Pull requests into `main` may only come from `develop`. In the
-registration-system-api this is enforced by a GitHub Action.
+Every change is made on its own branch, created from `main`. Branch names
+follow [Conventional Branch](https://conventionalbranch.org/) and are
+written in lowercase with hyphens:
+
+```
+feature/login
+bugfix/registration-link-expiry
+hotfix/broken-deploy
+release/v1.0.0
+chore/update-dependencies
+```
+
+When the work is done, open a pull request into `main`.
 
 ## Code Conventions
 
