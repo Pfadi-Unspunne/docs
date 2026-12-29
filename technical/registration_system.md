@@ -14,6 +14,8 @@ required for the parents.
 | [registration-system-api](https://github.com/Pfadi-Unspunne/registration-system-api) | API built with NestJS, Prisma and MariaDB |
 | [registration-system-frontend](https://github.com/Pfadi-Unspunne/registration-system-frontend) | Frontend built with Vue 3 and Vite |
 
+The details are documented in [API](api.md) and [Frontend](frontend.md).
+
 ## Workflow
 
 1. A leader creates an activity and invites participants directly or through
